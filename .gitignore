@@ -1,0 +1,21 @@
+# Бэкапы
+*.bak
+*.backup
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel
+.vercel/

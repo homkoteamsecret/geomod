@@ -1,0 +1,8 @@
+{
+  "name": "geofront",
+  "productName": "Geofront",
+  "version": "1.7.9",
+  "description": "Geofront — интерактивная песочница линии фронта",
+  "main": "main.js",
+  "author": "Geofront"
+}
